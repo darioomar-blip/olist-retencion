@@ -9,3 +9,5 @@ statsmodels>=0.14
 prophet>=1.1
 jupyter>=1.0
 nbformat>=5.9
+pyarrow>=14.0
+streamlit>=1.30

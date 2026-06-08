@@ -1,8 +1,10 @@
 # Datos crudos: no commitear (se baja de Kaggle, instrucciones en README)
 data/raw/
 
-# Datos procesados: no commitear (se regeneran corriendo los notebooks)
-data/processed/
+# Datos procesados: ignorar la carpeta pero permitir los parquets
+# (necesarios para que el dashboard de Streamlit Cloud funcione)
+data/processed/*
+!data/processed/*.parquet
 
 # Python
 __pycache__/
