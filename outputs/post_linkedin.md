@@ -35,9 +35,12 @@ Si tuvieras este dataset, ¿qué pregunta harías que yo no hice?
 
 ---
 
-## Primer comentario (link al repo)
+## Primer comentario (link al dashboard y al repo)
 
 ```
+Dashboard interactivo (3 tabs: cohortes, segmentos con simulador de reactivación, forecast):
+https://darioomar-olist.streamlit.app/
+
 Repo completo con los 4 notebooks, módulos reusables y todas las figuras:
 https://github.com/darioomar-blip/olist-retencion
 

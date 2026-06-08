@@ -2,6 +2,8 @@
 
 > El 97% de los clientes del marketplace brasileño Olist compran una sola vez. Modelar reactivación masiva no salva el negocio — los datos dicen que el problema es estructural, no de campañas.
 
+**Live demo:** https://darioomar-olist.streamlit.app/ (3 tabs interactivas: cohortes, segmentos + simulador, forecast)
+
 ![Banner](outputs/banner.png)
 
 ## Resumen
@@ -81,9 +83,10 @@ End-to-end completo (los cuatro notebooks) corre en ~34 segundos en una laptop n
 
 ```
 olist-retencion/
+├── app.py                (dashboard Streamlit, deploy en share.streamlit.io)
 ├── data/
 │   ├── raw/              (no commiteado, instrucciones arriba)
-│   └── processed/        (parquets generados por los notebooks)
+│   └── processed/        (parquets, consumidos por la app)
 ├── notebooks/
 │   ├── 01_limpieza_y_eda.ipynb
 │   ├── 02_cohortes_y_rfm.ipynb
@@ -100,7 +103,13 @@ olist-retencion/
 │   ├── figs/             (13 PNG)
 │   ├── tables/           (5 CSV: métricas, coeficientes, forecast)
 │   └── banner.png        (imagen del post)
+├── .streamlit/config.toml
 └── requirements.txt
+```
+
+Para correr el dashboard local:
+```bash
+streamlit run app.py
 ```
 
 ## Qué aprendí
