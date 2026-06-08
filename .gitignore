@@ -1,0 +1,20 @@
+# Datos crudos: no commitear (se baja de Kaggle, instrucciones en README)
+data/raw/
+
+# Datos procesados: no commitear (se regeneran corriendo los notebooks)
+data/processed/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Build artefacts del entorno
+*.egg-info/

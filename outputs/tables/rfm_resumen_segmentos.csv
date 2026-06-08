@@ -1,0 +1,5 @@
+cluster,clientes,recencia_mediana,frecuencia_mediana,monetario_mediano,revenue_total,pct_clientes,pct_revenue,nombre
+2,32393,158.0,1.0,159.0,8131182.1,34.7,61.5,recientes_alto_valor
+3,27141,419.0,1.0,81.96,2983335.12,29.1,22.6,dormidos
+0,31015,156.0,1.0,43.75,1377322.96,33.2,10.4,recientes_bajo_valor
+1,2801,199.0,2.0,182.10000000000002,728408.75,3.0,5.5,recompradores
